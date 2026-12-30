@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramesh Arya Mobile Repair Shop | Dharamshala</title>
+  <style>
+    /* ========================
+       12 VIBRANT COLOR THEMES + CUSTOM PICKER SUPPORT
+       ======================== */
+    :root {
+      /* 1. Peacock Teal & Saffron (Default) */
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --primary-soft: #ccfbf1;
+      --secondary: #ea580c;
+      --secondary-soft: #ffedd5;
+      --accent: #0284c7;
+      --bg-base: #e6f4f1;
+      --bg-mesh:
+        radial-gradient(rgba(15, 118, 110, 0.08) 1.2px, transparent 1.2px),
+        radial-gradient(ellipse 65% 50% at 8% 10%, rgba(20, 184, 166, 0.28), transparent 62%),
+        radial-gradient(ellipse 55% 45% at 92% 14%, rgba(249, 115, 22, 0.22), transparent 60%),
+        linear-gradient(160deg, #e2f5f1 0%, #fdf4e7 52%, #e4f1fb 100%);
+      --hero-bg: linear-gradient(135deg, #062c30 0%, var(--primary) 52%, var(--secondary) 100%);
+      --card-bg: rgba(255, 252, 247, 0.92);
+      --card-solid: #fffcf7;
+      --media-bg: radial-gradient(circle at center, #ffffff 45%, #e6f7f5 100%);
+      --surface-tint: #f0fdfa;
+      --text-dark: #0f172a;
+      --text-muted: #475569;
+      --border: rgba(15, 118, 110, 0.24);
+      --whatsapp: #16a34a;
+      --whatsapp-dark: #15803d;
+      --facebook: #1877f2;
+      --shadow-sm: 0 8px 24px rgba(15, 23, 42, 0.08);
+      --shadow-md: 0 18px 36px rgba(15, 23, 42, 0.16);
+    }
+
+    /* 2. Royal Plum & Rose */
+    body[data-theme="plum"] {
+      --primary: #7e22ce; --primary-dark: #581c87; --primary-soft: #f3e8ff;
+      --secondary: #e11d48; --secondary-soft: #ffe4e6; --accent: #d97706;
+      --bg-base: #f5ecff; --card-solid: #fff9fc; --surface-tint: #faf5ff;
+      --bg-mesh: linear-gradient(160deg, #f3e8ff 0%, #fff1f2 52%, #fef3c7 100%);
+    }
+    /* 3. Sunset Indigo & Orange */
+    body[data-theme="sunset"] {
+      --primary: #4338ca; --primary-dark: #312e81; --primary-soft: #e0e7ff;
+      --secondary: #f97316; --secondary-soft: #ffedd5; --accent: #0d9488;
+      --bg-base: #eef2ff; --card-solid: #fffbf7; --surface-tint: #eef2ff;
+      --bg-mesh: linear-gradient(160deg, #e0e7ff 0%, #fff7ed 50%, #ccfbf1 100%);
+    }
+    /* 4. Emerald & Gold */
+    body[data-theme="emerald"] {
+      --primary: #047857; --primary-dark: #064e3b; --primary-soft: #d1fae5;
+      --secondary: #b45309; --secondary-soft: #fef3c7; --accent: #059669;
+      --bg-base: #ecfdf5; --card-solid: #fcfffa; --surface-tint: #ecfdf5;
+      --bg-mesh: linear-gradient(160deg, #d1fae5 0%, #fefce8 55%, #ecfdf5 100%);
+    }
+    /* 5. Crimson & Amber */
+    body[data-theme="crimson"] {
+      --primary: #be123c; --primary-dark: #881337; --primary-soft: #ffe4e6;
+      --secondary: #d97706; --secondary-soft: #fef3c7; --accent: #e11d48;
+      --bg-base: #fff1f2; --card-solid: #fffafa; --surface-tint: #fff1f2;
+      --bg-mesh: linear-gradient(160deg, #ffe4e6 0%, #fffbeb 55%, #fce7f3 100%);
+    }
+    /* 6. Ocean Cyan & Coral */
+    body[data-theme="ocean"] {
+      --primary: #0369a1; --primary-dark: #0c4a6e; --primary-soft: #e0f2fe;
+      --secondary: #f43f5e; --secondary-soft: #ffe4e6; --accent: #06b6d4;
+      --bg-base: #e0f2fe; --card-solid: #f8fdff; --surface-tint: #f0f9ff;
+      --bg-mesh: linear-gradient(160deg, #e0f2fe 0%, #f0f9ff 50%, #fff1f2 100%);
+    }
+    /* 7. Midnight Violet & Mint */
+    body[data-theme="midnight"] {
+      --primary: #6d28d9; --primary-dark: #4c1d95; --primary-soft: #ede9fe;
+      --secondary: #059669; --secondary-soft: #d1fae5; --accent: #8b5cf6;
+      --bg-base: #ede9fe; --card-solid: #fcfaff; --surface-tint: #f5f3ff;
+      --bg-mesh: linear-gradient(160deg, #ede9fe 0%, #f5f3ff 50%, #d1fae5 100%);
+    }
+    /* 8. Terracotta & Turquoise */
+    body[data-theme="terracotta"] {
+      --primary: #c2410c; --primary-dark: #7c2d12; --primary-soft: #ffedd5;
+      --secondary: #0d9488; --secondary-soft: #ccfbf1; --accent: #ea580c;
+      --bg-base: #ffedd5; --card-solid: #fffcf8; --surface-tint: #fff7ed;
+      --bg-mesh: linear-gradient(160deg, #ffedd5 0%, #fff7ed 50%, #ccfbf1 100%);
+    }
+    /* 9. Cobalt Blue & Lime */
+    body[data-theme="cobalt"] {
+      --primary: #1d4ed8; --primary-dark: #1e3a8a; --primary-soft: #dbeafe;
+      --secondary: #65a30d; --secondary-soft: #ecfccb; --accent: #2563eb;
+      --bg-base: #eff6ff; --card-solid: #f8fbff; --surface-tint: #eff6ff;
+      --bg-mesh: linear-gradient(160deg, #dbeafe 0%, #f8fafc 50%, #ecfccb 100%);
+    }
+    /* 10. Rosewood & Peach */
+    body[data-theme="rosewood"] {
+      --primary: #9d174d; --primary-dark: #831843; --primary-soft: #fce7f3;
+      --secondary: #ea580c; --secondary-soft: #ffedd5; --accent: #db2777;
+      --bg-base: #fdf2f8; --card-solid: #fffafc; --surface-tint: #fdf2f8;
+      --bg-mesh: linear-gradient(160deg, #fce7f3 0%, #fff7ed 55%, #fbcfe8 100%);
+    }
+    /* 11. Olive & Mustard */
+    body[data-theme="olive"] {
+      --primary: #3f6212; --primary-dark: #365314; --primary-soft: #ecfccb;
+      --secondary: #ca8a04; --secondary-soft: #fef9c3; --accent: #65a30d;
+      --bg-base: #f7fee7; --card-solid: #fcfff5; --surface-tint: #f7fee7;
+      --bg-mesh: linear-gradient(160deg, #ecfccb 0%, #fefce8 55%, #dcfce7 100%);
+    }
+    /* 12. Berry Magenta & Sky */
+    body[data-theme="berry"] {
+      --primary: #a21caf; --primary-dark: #701a75; --primary-soft: #fae8ff;
+      --secondary: #0284c7; --secondary-soft: #e0f2fe; --accent: #c026d3;
+      --bg-base: #fdf4ff; --card-solid: #fffaff; --surface-tint: #fdf4ff;
+      --bg-mesh: linear-gradient(160deg, #fae8ff 0%, #f0f9ff 55%, #f5d0fe 100%);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      color: var(--text-dark);
+      line-height: 1.6;
+      background-color: var(--bg-base);
+      background-image: var(--bg-mesh);
+      background-attachment: fixed;
+      transition: background 0.35s ease;
+    }
+
+    #scroll-progress {
+      position: fixed; top: 0; left: 0; height: 4px; width: 0%;
+      background: linear-gradient(90deg, var(--secondary), var(--primary), var(--accent));
+      z-index: 1200;
+    }
+
+    header {
+      background: rgba(255, 252, 247, 0.88);
+      backdrop-filter: blur(16px);
+      border-bottom: 1.5px solid var(--border);
+      position: sticky; top: 0; z-index: 100;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.07);
+    }
+
+    .nav-container {
+      max-width: 1260px; margin: 0 auto; padding: 10px 18px;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+    }
+
+    .logo {
+      font-size: 1.1rem; font-weight: 800;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      text-decoration: none;
+    }
+
+    .nav-right { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    nav ul { list-style: none; display: flex; gap: 10px; flex-wrap: wrap; }
+    nav a { text-decoration: none; color: var(--text-dark); font-weight: 700; font-size: 0.86rem; padding: 5px 8px; border-radius: 8px; transition: 0.2s; }
+    nav a:hover { color: var(--primary); background: var(--primary-soft); }
+
+    /* 12-Color Theme Bar + Custom Color Picker */
+    .theme-bar {
+      background: var(--surface-tint);
+      border-bottom: 1px solid var(--border);
+      padding: 7px 18px;
+    }
+    .theme-bar-inner {
+      max-width: 1260px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px;
+      font-size: 0.8rem; font-weight: 700; color: var(--text-muted);
+    }
+    .theme-dot {
+      width: 20px; height: 20px; border-radius: 50%; border: 2px solid #fff;
+      cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.22); transition: transform 0.16s;
+    }
+    .theme-dot:hover { transform: scale(1.22); }
+    .theme-dot.active { outline: 2px solid var(--text-dark); transform: scale(1.16); }
+
+    .custom-picker-wrap {
+      display: inline-flex; align-items: center; gap: 5px;
+      background: #fff; border: 1px solid var(--border); padding: 2px 8px; border-radius: 999px;
+      margin-left: 6px;
+    }
+    .custom-picker-wrap input[type="color"] {
+      width: 20px; height: 20px; border: none; background: transparent; cursor: pointer; padding: 0;
+    }
+
+    .cart-nav-btn {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #fff; border: none; padding: 8px 15px; border-radius: 999px;
+      font-weight: 700; font-size: 0.85rem; cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--hero-bg);
+      color: #fff; padding: 62px 20px 58px; text-align: center;
+      border-bottom: 4px solid var(--secondary);
+    }
+    .hero-content { max-width: 1200px; margin: 0 auto; }
+    .status-row { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+    .open-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(15, 23, 42, 0.42); border: 1px solid rgba(255,255,255,0.3);
+      color: #fff; font-size: 0.82rem; font-weight: 700; padding: 5px 14px; border-radius: 999px;
+    }
+    .live-dot { width: 9px; height: 9px; border-radius: 50%; background: #4ade80; animation: pulseDot 1.8s infinite; }
+    .live-dot.closed { background: #fbbf24; animation: none; }
+    @keyframes pulseDot {
+      0% { box-shadow: 0 0 0 0 rgba(74,222,128,0.75); }
+      70% { box-shadow: 0 0 0 8px rgba(74,222,128,0); }
+      100% { box-shadow: 0 0 0 0 rgba(74,222,128,0); }
+    }
+    .hero h1 { font-size: clamp(2rem, 4.2vw, 3rem); margin-bottom: 12px; text-shadow: 0 4px 16px rgba(0,0,0,0.25); }
+    .hero p { max-width: 760px; margin: 0 auto 20px; color: #fef3c7; font-size: 1.02rem; }
+    .hero-stats, .hero-buttons, .hero-social-strip { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+    .stat-pill { background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28); padding: 6px 13px; border-radius: 10px; font-size: 0.84rem; font-weight: 700; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 10px 18px; border-radius: 10px; font-weight: 700; text-decoration: none;
+      cursor: pointer; border: none; font-size: 0.88rem; transition: transform 0.15s, filter 0.2s;
+    }
+    .btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
+    .btn-primary { background: linear-gradient(135deg, var(--primary), var(--accent)); color: #fff; }
+    .btn-secondary { background: linear-gradient(135deg, var(--secondary), #f59e0b); color: #fff; }
+    .btn-hero-light { background: #fffbeb; color: var(--primary-dark); }
+    .btn-outline { background: var(--card-solid); color: var(--primary); border: 1.5px solid var(--primary); }
+    .btn-whatsapp { background: linear-gradient(135deg, var(--whatsapp), #22c55e); color: #fff; }
+    .btn-instagram { background: linear-gradient(45deg, #f09433, #dc2743, #bc1888); color: #fff; }
+    .btn-facebook { background: var(--facebook); color: #fff; }
+    .btn-small { padding: 7px 11px; font-size: 0.79rem; border-radius: 8px; }
+
+    /* Sections */
+    section { max-width: 1240px; margin: 0 auto; padding: 52px 20px; }
+    .section-header { text-align: center; margin-bottom: 26px; }
+    .section-tag {
+      display: inline-block; background: linear-gradient(135deg, var(--primary-soft), var(--secondary-soft));
+      border: 1px solid var(--border); color: var(--primary-dark);
+      font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.7px;
+      padding: 5px 14px; border-radius: 999px; margin-bottom: 8px;
+    }
+    .section-header h2 { font-size: clamp(1.65rem, 3vw, 2.15rem); margin-bottom: 6px; }
+    .section-header p { color: var(--text-muted); max-width: 700px; margin: 0 auto; }
+
+    /* Showcase */
+    .showcase-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 22px; }
+    .showcase-card {
+      background: var(--card-bg); border: 1.5px solid var(--border); border-top: 4px solid var(--primary);
+      border-radius: 18px; padding: 22px; box-shadow: var(--shadow-sm);
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .photo-stage { position: relative; width: 100%; height: 295px; border-radius: 14px; overflow: hidden; background: var(--primary-soft); border: 1.5px solid var(--border); cursor: zoom-in; margin-bottom: 12px; }
+    .photo-stage img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s; }
+    .photo-stage:hover img { transform: scale(1.05); }
+    .zoom-pill { position: absolute; bottom: 10px; right: 10px; background: rgba(15,23,42,0.8); color: #fff; font-size: 0.74rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
+    .thumb-strip { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+    .thumb-btn { padding: 6px 13px; border-radius: 8px; border: 1.5px solid var(--border); background: var(--surface-tint); font-size: 0.82rem; font-weight: 700; cursor: pointer; }
+    .thumb-btn.active { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: #fff; border-color: transparent; }
+    .owner-header { display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .owner-photo-stage { width: 195px; height: 195px; border-radius: 50%; overflow: hidden; border: 5px solid var(--secondary); margin: 8px auto 14px; cursor: zoom-in; }
+    .owner-photo-stage img { width: 100%; height: 100%; object-fit: cover; }
+    .upload-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--border); }
+    .file-input { display: none; }
+
+    /* Toolbars & Filters */
+    .catalog-toolbar {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+      margin-bottom: 16px; background: var(--card-bg); border: 1.5px solid var(--border);
+      border-radius: 14px; padding: 12px 15px; box-shadow: var(--shadow-sm);
+    }
+    .search-input, .sort-select, .form-control { padding: 10px 13px; border: 1.5px solid var(--border); border-radius: 10px; font-size: 0.89rem; background: #fffdf9; outline: none; }
+    .search-input { flex: 1; min-width: 220px; }
+    .filter-bar { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 22px; }
+    .filter-btn { padding: 8px 15px; border-radius: 999px; border: 1.5px solid var(--border); background: var(--card-solid); color: var(--text-dark); font-weight: 700; font-size: 0.84rem; cursor: pointer; transition: 0.2s; }
+    .filter-btn.active, .filter-btn:hover { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: #fff; border-color: transparent; }
+
+    /* Helper */
+    .helper-box { background: linear-gradient(135deg, var(--primary-soft), var(--secondary-soft)); border: 1.5px solid var(--border); border-radius: 16px; padding: 20px; margin-bottom: 20px; }
+    .helper-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-top: 10px; align-items: end; }
+    .helper-result { margin-top: 14px; padding: 13px 16px; background: var(--card-solid); border-left: 5px solid var(--secondary); border-radius: 12px; display: none; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .helper-result.show { display: flex; }
+
+    /* Cards */
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--card-bg); border: 1.5px solid var(--border); border-radius: 16px; overflow: hidden;
+      display: flex; flex-direction: column; box-shadow: var(--shadow-sm); transition: transform 0.22s, box-shadow 0.22s, border-color 0.22s;
+    }
+    .card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); border-color: var(--secondary); }
+    .product-media {
+      position: relative; height: 190px; background: var(--media-bg);
+      display: flex; align-items: center; justify-content: center; overflow: hidden;
+      cursor: zoom-in; border-bottom: 1.5px solid var(--border); padding: 14px;
+    }
+    .product-media img { max-width: 100%; max-height: 100%; object-fit: contain; transition: transform 0.35s; }
+    .card:hover .product-media img { transform: scale(1.07); }
+    .badge-overlay { position: absolute; top: 10px; left: 10px; background: linear-gradient(135deg, var(--primary), var(--accent)); color: #fff; font-size: 0.69rem; font-weight: 800; padding: 3px 9px; border-radius: 999px; }
+    .wish-btn { position: absolute; top: 9px; right: 9px; width: 31px; height: 31px; border-radius: 50%; border: 1px solid var(--border); background: rgba(255,255,255,0.92); cursor: pointer; display: flex; align-items: center; justify-content: center; }
+    .wish-btn.saved { background: #ffe4e6; border-color: #f43f5e; }
+    .card-body { padding: 15px; display: flex; flex-direction: column; flex-grow: 1; }
+    .card h3 { font-size: 1rem; margin-bottom: 4px; }
+    .card-desc { color: var(--text-muted); font-size: 0.82rem; margin-bottom: 9px; }
+    .spec-pills { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 11px; }
+    .spec-pill { font-size: 0.7rem; font-weight: 700; background: var(--primary-soft); color: var(--primary-dark); padding: 3px 8px; border-radius: 6px; }
+    .price-row { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 10px; border-top: 1px dashed var(--border); gap: 6px; flex-wrap: wrap; }
+    .price { font-size: 1.18rem; font-weight: 800; color: var(--secondary); }
+    .card-actions { display: flex; gap: 5px; flex-wrap: wrap; }
+    .compare-toggle-btn { background: var(--surface-tint); color: var(--primary-dark); border: 1px solid var(--border); padding: 6px 8px; border-radius: 8px; font-size: 0.74rem; font-weight: 700; cursor: pointer; }
+    .compare-toggle-btn.selected { background: var(--secondary); color: #fff; border-color: var(--secondary); }
+
+    /* Repair */
+    .repair-highlight-strip { background: linear-gradient(135deg, var(--primary-soft), var(--secondary-soft)); border: 2px solid var(--secondary); border-radius: 16px; padding: 18px 22px; margin-bottom: 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .repair-price-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; margin-bottom: 24px; }
+    .repair-price-card { background: var(--card-bg); border: 1.5px solid var(--border); border-top: 4px solid var(--secondary); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; }
+    .repair-meta { display: flex; justify-content: space-between; align-items: center; padding-top: 10px; border-top: 1px dashed var(--border); margin-top: 10px; }
+    .repair-cost { font-weight: 800; color: var(--secondary); }
+    .repair-time { font-size: 0.74rem; font-weight: 700; background: var(--primary-soft); color: var(--primary-dark); padding: 3px 8px; border-radius: 999px; }
+    .repair-layout { display: grid; grid-template-columns: 1fr 1.15fr; gap: 22px; }
+    .repair-stack { display: flex; flex-direction: column; gap: 16px; }
+    .repair-card { background: var(--card-bg); border: 1.5px solid var(--border); border-radius: 16px; padding: 20px; }
+    .badge { display: inline-block; background: linear-gradient(135deg, var(--primary), var(--secondary)); color: #fff; font-size: 0.73rem; font-weight: 800; padding: 4px 10px; border-radius: 7px; margin-bottom: 8px; }
+    .repair-list { margin-top: 8px; padding-left: 18px; color: var(--text-muted); }
+    .form-group { margin-bottom: 12px; }
+    .form-group label { display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 4px; }
+    .form-control { width: 100%; }
+    .estimate-banner { background: linear-gradient(135deg, var(--primary-soft), var(--secondary-soft)); border: 1.5px solid var(--primary); border-radius: 12px; padding: 12px 15px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+    .estimate-price { font-size: 1.24rem; font-weight: 800; color: var(--secondary); }
+
+    /* Contact */
+    .contact-box { background: var(--card-bg); border: 1.5px solid var(--border); border-left: 6px solid var(--primary); border-radius: 16px; padding: 26px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; align-items: center; }
+    .contact-actions { display: flex; flex-direction: column; gap: 10px; }
+    .social-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+    /* Modals & Floating */
+    .compare-dock { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%) translateY(120px); background: linear-gradient(135deg, #0f172a, var(--primary-dark)); color: #fff; padding: 10px 18px; border-radius: 999px; display: flex; align-items: center; gap: 12px; z-index: 450; transition: transform 0.3s; }
+    .compare-dock.show { transform: translateX(-50%) translateY(0); }
+    .compare-modal, .lightbox, .cart-overlay { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.78); backdrop-filter: blur(5px); z-index: 1000; align-items: center; justify-content: center; padding: 16px; }
+    .compare-modal.open, .lightbox.open, .cart-overlay.open { display: flex; }
+    .cart-overlay { justify-content: flex-end; padding: 0; }
+    .compare-box { background: var(--card-solid); border-radius: 18px; max-width: 900px; width: 100%; max-height: 88vh; overflow-y: auto; padding: 22px; border: 2px solid var(--primary); }
+    .compare-table { width: 100%; border-collapse: collapse; margin-top: 14px; }
+    .compare-table th, .compare-table td { border: 1px solid var(--border); padding: 10px; text-align: center; font-size: 0.87rem; }
+    .compare-table th { background: var(--primary-soft); color: var(--primary-dark); }
+    .cart-drawer { width: 100%; max-width: 390px; background: var(--card-solid); height: 100%; display: flex; flex-direction: column; }
+    .cart-header { padding: 16px 20px; background: linear-gradient(135deg, var(--primary-soft), var(--secondary-soft)); display: flex; justify-content: space-between; align-items: center; }
+    .cart-items { flex: 1; overflow-y: auto; padding: 14px 20px; }
+    .cart-item { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px dashed var(--border); }
+    .qty-controls { display: flex; align-items: center; gap: 8px; }
+    .qty-btn { width: 26px; height: 26px; border-radius: 6px; border: 1px solid var(--border); background: var(--primary-soft); cursor: pointer; font-weight: 800; }
+    .cart-footer { padding: 16px 20px; background: var(--surface-tint); border-top: 1.5px solid var(--border); }
+    .cart-total-row { display: flex; justify-content: space-between; font-size: 1.15rem; font-weight: 800; margin-bottom: 12px; }
+    .lightbox-box { background: var(--card-solid); border-radius: 16px; max-width: 720px; width: 100%; overflow: hidden; position: relative; border: 2px solid var(--primary); }
+    .lightbox-img-wrap { background: var(--media-bg); height: 360px; display: flex; align-items: center; justify-content: center; cursor: zoom-in; padding: 18px; }
+    .lightbox-img-wrap img { max-width: 100%; max-height: 100%; object-fit: contain; transition: transform 0.3s; }
+    .lightbox-img-wrap.zoomed img { transform: scale(1.45); }
+    .lightbox-close { position: absolute; top: 10px; right: 10px; width: 34px; height: 34px; border-radius: 50%; border: none; background: #0f172a; color: #fff; cursor: pointer; }
+    .lightbox-details { padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .floating-bar { position: fixed; right: 16px; bottom: 16px; display: flex; flex-direction: column; gap: 9px; z-index: 300; }
+    .float-btn { padding: 10px 15px; border-radius: 999px; color: #fff; font-weight: 700; font-size: 0.83rem; text-decoration: none; border: none; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,0.24); }
+    #top-btn { display: none; background: linear-gradient(135deg, var(--secondary), #f59e0b); }
+    .toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(90px); background: #0f172a; color: #fff; padding: 10px 22px; border-radius: 999px; font-size: 0.87rem; font-weight: 700; z-index: 1200; opacity: 0; transition: all 0.25s; pointer-events: none; }
+    .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+    .empty-msg { grid-column: 1 / -1; text-align: center; padding: 30px; color: var(--text-muted); background: var(--card-bg); border-radius: 14px; border: 1.5px dashed var(--border); }
+    footer { background: linear-gradient(135deg, #0f172a, var(--primary-dark)); color: #e2e8f0; text-align: center; padding: 26px 20px; font-size: 0.9rem; margin-top: 24px; border-top: 4px solid var(--secondary); }
+
+    @media (max-width: 860px) { .showcase-grid, .repair-layout, .social-row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body data-theme="peacock">
+
+  <div id="scroll-progress"></div>
+
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">📱 Ramesh Arya Mobile Repair Shop</a>
+      <div class="nav-right">
+        <nav>
+          <ul>
+            <li><a href="#about-shop">About</a></li>
+            <li><a href="#phones">Phones (20)</a></li>
+            <li><a href="#accessories">Accessories (80)</a></li>
+            <li><a href="#repair">Repairing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="cart-nav-btn" onclick="toggleCart(true)">🛒 Cart (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+
+    <!-- 12 Preset Color Themes + Custom Color Picker -->
+    <div class="theme-bar">
+      <div class="theme-bar-inner">
+        <span>🎨 Colors:</span>
+        <button class="theme-dot active" data-set-theme="peacock" style="background:linear-gradient(135deg,#0f766e,#ea580c);" onclick="setTheme('peacock',this)" title="Peacock & Saffron"></button>
+        <button class="theme-dot" data-set-theme="plum" style="background:linear-gradient(135deg,#7e22ce,#e11d48);" onclick="setTheme('plum',this)" title="Royal Plum & Rose"></button>
+        <button class="theme-dot" data-set-theme="sunset" style="background:linear-gradient(135deg,#4338ca,#f97316);" onclick="setTheme('sunset',this)" title="Sunset & Indigo"></button>
+        <button class="theme-dot" data-set-theme="emerald" style="background:linear-gradient(135deg,#047857,#b45309);" onclick="setTheme('emerald',this)" title="Emerald & Gold"></button>
+        <button class="theme-dot" data-set-theme="crimson" style="background:linear-gradient(135deg,#be123c,#d97706);" onclick="setTheme('crimson',this)" title="Crimson & Amber"></button>
+        <button class="theme-dot" data-set-theme="ocean" style="background:linear-gradient(135deg,#0369a1,#f43f5e);" onclick="setTheme('ocean',this)" title="Ocean & Coral"></button>
+        <button class="theme-dot" data-set-theme="midnight" style="background:linear-gradient(135deg,#6d28d9,#059669);" onclick="setTheme('midnight',this)" title="Midnight & Mint"></button>
+        <button class="theme-dot" data-set-theme="terracotta" style="background:linear-gradient(135deg,#c2410c,#0d9488);" onclick="setTheme('terracotta',this)" title="Terracotta & Turquoise"></button>
+        <button class="theme-dot" data-set-theme="cobalt" style="background:linear-gradient(135deg,#1d4ed8,#65a30d);" onclick="setTheme('cobalt',this)" title="Cobalt & Lime"></button>
+        <button class="theme-dot" data-set-theme="rosewood" style="background:linear-gradient(135deg,#9d174d,#ea580c);" onclick="setTheme('rosewood',this)" title="Rosewood & Peach"></button>
+        <button class="theme-dot" data-set-theme="olive" style="background:linear-gradient(135deg,#3f6212,#ca8a04);" onclick="setTheme('olive',this)" title="Olive & Mustard"></button>
+        <button class="theme-dot" data-set-theme="berry" style="background:linear-gradient(135deg,#a21caf,#0284c7);" onclick="setTheme('berry',this)" title="Berry & Sky"></button>
+
+        <span class="custom-picker-wrap" title="Pick Any Custom Colors">
+          <span>Custom:</span>
+          <input type="color" id="custom-primary" value="#0f766e" oninput="applyCustomColors()" aria-label="Custom Primary Color" />
+          <input type="color" id="custom-secondary" value="#ea580c" oninput="applyCustomColors()" aria-label="Custom Accent Color" />
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <div class="hero">
+    <div class="hero-content">
+      <div class="status-row">
+        <span class="open-pill"><span class="live-dot" id="live-dot"></span><span id="live-status-text">Checking shop hours...</span></span>
+        <span class="open-pill">🕒 Mon – Sun • 9:00 AM – 7:00 PM | Dharamshala</span>
+      </div>
+      <h1>Ramesh Arya Mobile Repair Shop</h1>
+      <p>Dharamshala ka bharosemand mobile store — 20 latest real smartphones, 80 genuine branded accessories (4 categories × 20 items) aur fast mobile repairing sahi daam par.</p>
+      <div class="hero-stats">
+        <span class="stat-pill">📱 20 Real Phones</span>
+        <span class="stat-pill">🎧 80 Branded Accessories</span>
+        <span class="stat-pill">🎨 12 Themes + Custom Color</span>
+        <span class="stat-pill">🔧 Free Mobile Checkup</span>
+      </div>
+      <div class="hero-buttons">
+        <a href="#phones" class="btn btn-hero-light">📱 Explore 20 Phones</a>
+        <a href="#accessories" class="btn btn-secondary">🎧 80 Accessories</a>
+        <a href="tel:+919805292796" class="btn btn-whatsapp">📞 Call: +91 98052 92796</a>
+      </div>
+      <div class="hero-social-strip">
+        <a href="https://wa.me/919805292796?text=Hello%20Ramesh%20Arya%20Mobile%20Repair%20Shop" target="_blank" rel="noopener" class="btn btn-whatsapp btn-small">💬 WhatsApp</a>
+        <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/" target="_blank" rel="noopener" class="btn btn-instagram btn-small">Instagram</a>
+        <a href="https://www.facebook.com/YOUR_FACEBOOK_PAGE/" target="_blank" rel="noopener" class="btn btn-facebook btn-small">Facebook</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Shop & Owner -->
+  <section id="about-shop">
+    <div class="section-header">
+      <span class="section-tag">About Us</span>
+      <h2>Visit Our Shop &amp; Meet the Owner</h2>
+      <p>Photo par click karke zoom karein ya niche button se apni asli shop aur owner photo upload karein.</p>
+    </div>
+
+    <div class="showcase-grid">
+      <div class="showcase-card">
+        <div>
+          <span class="badge">Our Storefront</span>
+          <h3 style="margin-bottom:10px;">Ramesh Arya Mobile Repair Shop</h3>
+          <div class="photo-stage" onclick="openMediaLightbox('shop')">
+            <img id="shop-main-img" src="images/shop.jpg" alt="Ramesh Arya Mobile Repair Shop" onerror="setShopFallback(this)" />
+            <span class="zoom-pill">🔍 Click to Zoom</span>
+          </div>
+          <div class="thumb-strip">
+            <button class="thumb-btn active" onclick="switchShopView('front', this)">Shop Front</button>
+            <button class="thumb-btn" onclick="switchShopView('inside', this)">Repair Counter</button>
+          </div>
+          <p class="card-desc">Khaniyara Road, Kand (Uparli Dar), Dharamshala mein original spare parts, same-day mobile repair, latest smartphones aur branded accessories.</p>
+        </div>
+        <div class="upload-row">
+          <span style="font-size:0.8rem; color:var(--text-muted);" id="shop-file-hint">Path: <code>images/shop.jpg</code></span>
+          <div>
+            <input type="file" accept="image/*" id="shop-upload" class="file-input" onchange="previewUploadedPhoto(event, 'shop')" />
+            <button class="btn btn-outline btn-small" onclick="document.getElementById('shop-upload').click()">📤 Upload Shop Pic</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="showcase-card">
+        <div class="owner-header">
+          <span class="badge">Shop Owner &amp; Lead Technician</span>
+          <div class="owner-photo-stage" onclick="openMediaLightbox('owner')">
+            <img id="owner-img" src="images/owner.jpg" alt="Ramesh Arya - Shop Owner" onerror="setOwnerFallback(this)" />
+          </div>
+          <h3>Ramesh Arya</h3>
+          <p class="card-desc" style="margin-top:8px;">Dharamshala mein honest smartphone guidance, genuine spare parts aur fast hardware &amp; software repair service ke liye bharosemand naam.</p>
+        </div>
+        <div class="upload-row">
+          <span style="font-size:0.8rem; color:var(--text-muted);">Path: <code>images/owner.jpg</code></span>
+          <div>
+            <input type="file" accept="image/*" id="owner-upload" class="file-input" onchange="previewUploadedPhoto(event, 'owner')" />
+            <button class="btn btn-outline btn-small" onclick="document.getElementById('owner-upload').click()">📤 Upload Owner Pic</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 20 Real Phones -->
+  <section id="phones">
+    <div class="section-header">
+      <span class="section-tag">20 Real Smartphones • Price Categories</span>
+      <h2>Smartphones by Price Range (20 Phones)</h2>
+      <p>Budget select karein, ❤️ Wishlist mein save karein, ya 2–3 phones ko ⚖️ Compare karein.</p>
+    </div>
+
+    <div class="helper-box">
+      <span class="badge">Smart Phone Finder</span>
+      <h3>Apne budget ke hisaab se best phone chunein</h3>
+      <div class="helper-grid">
+        <div>
+          <label style="font-size:0.83rem; font-weight:700;">Select Price Range</label>
+          <select id="helper-budget" class="form-control">
+            <option value="under10k">Under ₹10,000</option>
+            <option value="10k-15k">₹10,000 – ₹15,000</option>
+            <option value="15k-30k">₹15,000 – ₹30,000</option>
+            <option value="above30k">Above ₹30,000</option>
+          </select>
+        </div>
+        <div>
+          <label style="font-size:0.83rem; font-weight:700;">Top Priority</label>
+          <select id="helper-priority" class="form-control">
+            <option value="battery">Long Battery Life</option>
+            <option value="camera">Best Camera &amp; Display</option>
+            <option value="charging">Fast Charging &amp; Performance</option>
+          </select>
+        </div>
+        <button class="btn btn-secondary" onclick="suggestPhone()">✨ Suggest Best Phone</button>
+      </div>
+      <div class="helper-result" id="helper-result"></div>
+    </div>
+
+    <div class="catalog-toolbar">
+      <input type="text" id="phone-search" class="search-input" placeholder="Search 20 real phones (Samsung, Redmi, Vivo, POCO, Motorola, OnePlus, Nothing, iPhone)..." oninput="renderPhones()" />
+      <select id="phone-sort" class="sort-select" onchange="renderPhones()">
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+        <option value="default">Featured</option>
+      </select>
+    </div>
+
+    <div class="filter-bar" id="phone-filters">
+      <button class="filter-btn active" onclick="filterPhones('All', this)">All Phones (20)</button>
+      <button class="filter-btn" onclick="filterPhones('under10k', this)">Under ₹10,000 (5)</button>
+      <button class="filter-btn" onclick="filterPhones('10k-15k', this)">₹10,000 – ₹15,000 (5)</button>
+      <button class="filter-btn" onclick="filterPhones('15k-30k', this)">₹15,000 – ₹30,000 (6)</button>
+      <button class="filter-btn" onclick="filterPhones('above30k', this)">Above ₹30,000 (4)</button>
+      <button class="filter-btn" onclick="filterPhones('wishlist', this)">❤️ Saved (<span id="phone-wish-count">0</span>)</button>
+    </div>
+
+    <div class="grid" id="phones-grid"></div>
+  </section>
+
+  <!-- 80 Real Accessories (4 Categories × 20 Items Each) -->
+  <section id="accessories">
+    <div class="section-header">
+      <span class="section-tag">80 Real Branded Accessories • 20 Per Category</span>
+      <h2>Mobile Accessories Divided by Item Category (80 Items)</h2>
+      <p>Har category mein 20 alag-alag real branded accessories hain — Chargers &amp; Power Banks (20), Audio &amp; Earwear (20), Covers &amp; Screen Guards (20), aur Cables, Stands &amp; Gadgets (20).</p>
+    </div>
+
+    <div class="catalog-toolbar">
+      <input type="text" id="acc-search" class="search-input" placeholder="Search 80 accessories (boAt, Spigen, Samsung, Apple, JBL, SanDisk, MagSafe, Tempered Glass)..." oninput="renderAccessories()" />
+      <select id="acc-sort" class="sort-select" onchange="renderAccessories()">
+        <option value="default">Sort: Featured</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+      </select>
+    </div>
+
+    <div class="filter-bar" id="accessory-filters">
+      <button class="filter-btn active" onclick="filterAccessories('All', this)">All Accessories (80)</button>
+      <button class="filter-btn" onclick="filterAccessories('Chargers & Power', this)">⚡ Chargers &amp; Power Banks (20)</button>
+      <button class="filter-btn" onclick="filterAccessories('Audio & Earwear', this)">🎧 Audio &amp; Earwear (20)</button>
+      <button class="filter-btn" onclick="filterAccessories('Covers & Guards', this)">🛡️ Covers &amp; Screen Guards (20)</button>
+      <button class="filter-btn" onclick="filterAccessories('Cables & Gadgets', this)">🔌 Cables, Stands &amp; Gadgets (20)</button>
+      <button class="filter-btn" onclick="filterAccessories('wishlist', this)">❤️ Saved (<span id="acc-wish-count">0</span>)</button>
+    </div>
+
+    <div class="grid" id="accessories-grid"></div>
+  </section>
+
+  <!-- Phone Repairing -->
+  <section id="repair">
+    <div class="section-header">
+      <span class="section-tag">Repairable Parts &amp; Real Shop Rates</span>
+      <h2>Mobile Repairing Items &amp; Genuine Price List</h2>
+      <p>Original spare parts ke saath fast mobile repairing.</p>
+    </div>
+
+    <div class="repair-highlight-strip">
+      <div>
+        <h3>🎉 Free Phone Checkup — ₹0 Charge!</h3>
+        <p>Sirf upar ka glass toota hai toh pura display mat badlein — <strong>₹450</strong> se front glass change karwayein.</p>
+      </div>
+      <a href="#repair-booking-box" class="btn btn-secondary btn-small">🔧 Book Free Checkup</a>
+    </div>
+
+    <div class="repair-price-grid" id="repair-price-grid"></div>
+
+    <div class="repair-layout">
+      <div class="repair-stack">
+        <div class="repair-card">
+          <span class="badge">Hardware Parts Repaired</span>
+          <h3>Screen, Battery, Charging &amp; Hardware</h3>
+          <ul class="repair-list">
+            <li>Broken Touch Glass &amp; Full Display Folder (LCD / AMOLED)</li>
+            <li>Original &amp; High-Backup Battery Replacement</li>
+            <li>Type-C / Micro-USB Charging Jack &amp; Charging IC Repair</li>
+            <li>Ear Speaker, Loudspeaker, Mic, Power/Volume Buttons &amp; SIM Tray</li>
+          </ul>
+        </div>
+        <div class="repair-card">
+          <span class="badge">Board &amp; Software Repairs</span>
+          <h3>Camera, Water Damage &amp; Software Care</h3>
+          <ul class="repair-list">
+            <li>Rear / Front Camera Glass &amp; Camera Module Replacement</li>
+            <li>Water Damage Ultrasonic Cleaning &amp; Dead Phone Recovery</li>
+            <li>Hanging Issue, OS Update &amp; Software Flashing</li>
+            <li>Pattern / FRP Unlocking (valid ID &amp; bill proof ke saath)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="repair-card" id="repair-booking-box">
+        <span class="badge">Instant Repair Estimator</span>
+        <h3 style="margin-bottom:12px;">Repair Cost Dekhein &amp; WhatsApp par Book Karein</h3>
+        <div class="form-group">
+          <label for="cust-name">Aapka Naam</label>
+          <input type="text" id="cust-name" class="form-control" placeholder="e.g. Rahul Sharma" />
+        </div>
+        <div class="form-group">
+          <label for="device-model">Phone Brand &amp; Model</label>
+          <input type="text" id="device-model" class="form-control" placeholder="e.g. POCO M7 Pro / Samsung F16" />
+        </div>
+        <div class="form-group">
+          <label for="repair-issue">Repairable Item Select Karein</label>
+          <select id="repair-issue" class="form-control" onchange="updateRepairEstimate()">
+            <option value="checkup">Free Phone Diagnosis / Checkup (₹0)</option>
+            <option value="glass">Front Touch Glass Only</option>
+            <option value="screen">Full Display / Folder Replacement</option>
+            <option value="battery">Mobile Battery Replacement</option>
+            <option value="charging">Charging Port / Type-C Jack Repair</option>
+            <option value="speaker">Ear Speaker, Ringer &amp; Mic</option>
+            <option value="backglass">Back Panel / Back Glass</option>
+            <option value="camera">Camera Glass &amp; Camera Module</option>
+            <option value="buttons">Power / Volume Button &amp; SIM Tray</option>
+            <option value="software">Software Fix &amp; Water Damage Care</option>
+          </select>
+        </div>
+        <div class="estimate-banner">
+          <div>
+            <div style="font-size:0.75rem; font-weight:700; color:var(--text-muted);">ESTIMATED COST</div>
+            <div class="estimate-price" id="est-price">₹0 (Free)</div>
+          </div>
+          <div style="font-weight:800; color:var(--primary-dark);" id="est-time">⏱ Time: 10 – 15 Mins</div>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button class="btn btn-whatsapp" style="flex:1;" onclick="bookRepairWhatsApp()">💬 Book on WhatsApp</button>
+          <a href="tel:+919805292796" class="btn btn-outline">📞 Call Shop</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="section-header">
+      <span class="section-tag">Connect With Us</span>
+      <h2>Contact, Call &amp; Social Media</h2>
+    </div>
+    <div class="contact-box">
+      <div>
+        <h3 style="color:var(--primary); margin-bottom:10px;">📍 Ramesh Arya Mobile Repair Shop</h3>
+        <p><strong>Address:</strong> Khaniyara Road, Kand (Uparli Dar), Dharamshala, Himachal Pradesh</p>
+        <p><strong>Phone / WhatsApp:</strong> +91 98052 92796</p>
+        <p><strong>Timings:</strong> Mon – Sun, 9:00 AM – 7:00 PM</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Khaniyara+Road+Kand+Uparli+Dar+Dharamshala+Himachal+Pradesh" target="_blank" rel="noopener" class="btn btn-outline btn-small" style="margin-top:10px;">🗺️ Open in Google Maps</a>
+      </div>
+      <div class="contact-actions">
+        <a href="tel:+919805292796" class="btn btn-primary">📞 Call Now (+91 98052 92796)</a>
+        <a href="https://wa.me/919805292796?text=Hello%20Ramesh%20Arya%20Mobile%20Repair%20Shop" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 WhatsApp Chat</a>
+        <div class="social-row">
+          <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/" target="_blank" rel="noopener" class="btn btn-instagram">Instagram</a>
+          <a href="https://www.facebook.com/YOUR_FACEBOOK_PAGE/" target="_blank" rel="noopener" class="btn btn-facebook">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compare Dock & Modal -->
+  <div class="compare-dock" id="compare-dock">
+    <span id="compare-dock-text" style="font-weight:700; font-size:0.88rem;">⚖️ 0 Phones</span>
+    <button class="btn btn-secondary btn-small" onclick="openCompareModal()">Compare Now</button>
+    <button class="btn btn-outline btn-small" onclick="clearCompare()">✕</button>
+  </div>
+
+  <div class="compare-modal" id="compare-modal" onclick="if(event.target===this) closeCompareModal()">
+    <div class="compare-box">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <h3>⚖️ Phone Side-by-Side Comparison</h3>
+        <button class="btn btn-outline btn-small" onclick="closeCompareModal()">✕ Close</button>
+      </div>
+      <div id="compare-content"></div>
+    </div>
+  </div>
+
+  <!-- Floating Bar -->
+  <div class="floating-bar">
+    <button id="top-btn" class="float-btn" onclick="window.scrollTo({top:0, behavior:'smooth'})">⬆️ Top</button>
+    <a href="https://wa.me/919805292796?text=Hello%20Ramesh%20Arya%20Mobile%20Repair%20Shop" target="_blank" rel="noopener" class="float-btn" style="background:var(--whatsapp);">💬 WhatsApp</a>
+    <a href="tel:+919805292796" class="float-btn" style="background:var(--primary);">📞 Call</a>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cart-overlay" onclick="if(event.target===this) toggleCart(false)">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <h3>🛒 Your Order Cart</h3>
+        <button class="btn btn-outline btn-small" onclick="toggleCart(false)">✕ Close</button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total-row">
+          <span>Total Estimate:</span>
+          <span id="cart-total">₹0</span>
+        </div>
+        <button class="btn btn-whatsapp" style="width:100%;" onclick="checkoutWhatsApp()">💬 Send Order on WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this) closeLightbox()">
+    <div class="lightbox-box">
+      <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+      <div class="lightbox-img-wrap" id="lightbox-wrap" onclick="toggleLightboxZoom()">
+        <img id="lightbox-img" src="" alt="Preview" referrerpolicy="no-referrer" />
+      </div>
+      <div class="lightbox-details">
+        <div>
+          <h3 id="lightbox-title">Item</h3>
+          <p id="lightbox-desc" style="font-size:0.86rem; color:var(--text-muted);"></p>
+        </div>
+        <strong id="lightbox-price" style="font-size:1.2rem; color:var(--secondary);"></strong>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <footer>
+    <p>© 2026 <strong>Ramesh Arya Mobile Repair Shop</strong> • Khaniyara Road, Kand (Uparli Dar), Dharamshala, HP</p>
+  </footer>
+
+  <script>
+    const SHOP_PHONE = "919805292796";
+
+    const priceCategoryLabels = {
+      "under10k": "Under ₹10,000",
+      "10k-15k": "₹10,000 – ₹15,000",
+      "15k-30k": "₹15,000 – ₹30,000",
+      "above30k": "Above ₹30,000"
+    };
+
+    function makeOfflineFallback(title, icon = "📱") {
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="320" height="220">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ccfbf1"/><stop offset="100%" stop-color="#ffedd5"/></linearGradient></defs>
+        <rect fill="url(#g)" width="320" height="220" rx="14"/>
+        <text x="50%" y="42%" text-anchor="middle" font-size="42">${icon}</text>
+        <text x="50%" y="68%" text-anchor="middle" fill="#0f172a" font-family="sans-serif" font-size="14" font-weight="bold">${title.slice(0, 28)}</text>
+      </svg>`;
+      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    }
+
+    function handleImgFallback(imgEl, thumbUrl, title, icon) {
+      if (!imgEl.dataset.triedThumb && thumbUrl) {
+        imgEl.dataset.triedThumb = "1";
+        imgEl.src = thumbUrl;
+      } else {
+        imgEl.onerror = null;
+        imgEl.src = makeOfflineFallback(title, icon);
+      }
+    }
+
+    // 20 REAL SMARTPHONES
+    const phones = [
+      { id: "p1", brand: "Nokia", name: "Nokia 105 Classic", priceCat: "under10k", price: 1099, priority: "battery", specs: ["Built-in UPI", "Wireless FM", "Long Backup"], desc: "Strong keypad phone with multi-day battery backup and UPI pay.", img: "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/k/b/o/-resized-original-imagch26hyzhgn9v.jpeg?q=70" },
+      { id: "p2", brand: "Redmi", name: "Redmi A3x", priceCat: "under10k", price: 6999, priority: "battery", specs: ["4GB / 64GB", "5000mAh", "6.71\" 90Hz"], desc: "Glass-back design with smooth 90Hz display and all-day battery.", img: "https://i03.appmifile.com/787_item_in/25/07/2024/73df3da327183065c583b34b18d6688b!600x600!85.png" },
+      { id: "p3", brand: "POCO", name: "POCO C61", priceCat: "under10k", price: 7499, priority: "battery", specs: ["4GB / 64GB", "Gorilla Glass 3", "5000mAh"], desc: "Durable daily smartphone with side fingerprint sensor.", img: "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/k/g/r/-original-imagzcfjsdxtrnnz.jpeg?q=70" },
+      { id: "p4", brand: "Realme", name: "Realme C61", priceCat: "under10k", price: 7699, priority: "charging", specs: ["4GB / 64GB", "IP54 ArmorShell", "32MP Cam"], desc: "Drop-resistant ArmorShell protection with 5000mAh battery.", img: "https://static2.realme.net/images/realme-narzo-n61/reliable/bg2.png" },
+      { id: "p5", brand: "Samsung", name: "Samsung Galaxy F06 5G", priceCat: "under10k", price: 9499, priority: "camera", specs: ["4GB / 128GB", "50MP Dual Cam", "5000mAh + 25W"], desc: "Budget 5G Samsung phone with 50MP main camera and 25W fast charge.", img: "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/e/r/f/-resized-original-imah56hkgehywn5b.jpeg?q=70" },
+      { id: "p6", brand: "Samsung", name: "Samsung Galaxy F16 5G", priceCat: "10k-15k", price: 12499, priority: "camera", specs: ["4GB / 128GB", "Super AMOLED", "50MP Triple Cam"], desc: "Vibrant Super AMOLED screen with Dimensity 6300 5G and 5000mAh battery.", img: "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/g/g/8/galaxy-m15-5g-sm-m156b-samsung-original-imah8j5yyx7ztqmv.jpeg?q=70" },
+      { id: "p7", brand: "Realme", name: "Realme P3x 5G", priceCat: "10k-15k", price: 12999, priority: "battery", specs: ["6GB / 128GB", "6000mAh + 45W", "Dimensity 6400"], desc: "Massive 6000mAh battery with 45W SuperVOOC fast charging.", img: "https://rukminim2.flixcart.com/image/480/640/xif0q/mobile/y/9/0/-original-imahyuhfg2z4fvyh.jpeg?q=20" },
+      { id: "p8", brand: "Motorola", name: "Motorola Moto G64 5G", priceCat: "10k-15k", price: 13999, priority: "battery", specs: ["8GB / 128GB", "6000mAh + 33W", "50MP OIS"], desc: "Clean Android with 6000mAh battery, Dolby Atmos and OIS camera.", img: "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/b/y/x/-resized-original-imah3xk8crpgrg9y.jpeg?q=70" },
+      { id: "p9", brand: "Vivo", name: "Vivo T4x 5G", priceCat: "10k-15k", price: 14499, priority: "battery", specs: ["6GB / 128GB", "6500mAh + 44W", "50MP AI Cam"], desc: "Balanced everyday 5G smartphone with huge battery and 44W FlashCharge.", img: "https://in-exstatic-vivofs.vivo.com/gdHFRinHEMrj3yPG/1713238642469/1a0c7dfede3c2f8e00f0c0b56e6b4391.png" },
+      { id: "p10", brand: "POCO", name: "POCO M7 Pro 5G", priceCat: "10k-15k", price: 14999, priority: "charging", specs: ["6GB / 128GB", "120Hz AMOLED", "5110mAh + 45W"], desc: "Smooth AMOLED display, 50MP OIS camera and Dimensity 7025 Ultra.", img: "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/aec5923d-e45f-46f8-a67d-d29802732618/Redmi-13-5G.jpeg" },
+      { id: "p11", brand: "Redmi", name: "Redmi Note 14 5G", priceCat: "15k-30k", price: 17999, priority: "camera", specs: ["6GB / 128GB", "120Hz AMOLED", "50MP Sony OIS"], desc: "Sleek AMOLED smartphone with Sony OIS camera and 45W fast charging.", img: "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/4/7/c/-resized-original-imagzrfwawrb9fzx.jpeg?q=70" },
+      { id: "p12", brand: "Motorola", name: "Motorola Moto G85 5G", priceCat: "15k-30k", price: 17999, priority: "camera", specs: ["8GB / 128GB", "3D Curved pOLED", "50MP OIS"], desc: "Premium 3D curved pOLED display and vegan leather back.", img: "https://cdn1.jiomartjcp.com/v2/catalog-cloud/jiomar/original/images/othe/kz4pix/.j/pg/motorolag855golivegreen128gb8gbram-0.jpg.jpg.e87028d82a.jpg" },
+      { id: "p13", brand: "POCO", name: "POCO X7 5G", priceCat: "15k-30k", price: 21999, priority: "charging", specs: ["8GB / 128GB", "Dimensity 7300 Ultra", "120Hz AMOLED"], desc: "High-speed gaming performance with 5500mAh battery and 45W charging.", img: "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/k/g/r/-original-imagzcfjsdxtrnnz.jpeg?q=70" },
+      { id: "p14", brand: "Motorola", name: "Motorola Edge 60 Fusion", priceCat: "15k-30k", price: 22999, priority: "camera", specs: ["8GB / 256GB", "Quad Curved pOLED", "5500mAh + 68W"], desc: "Clutter-free Android, IP68 protection and 50MP Sony camera.", img: "https://mc.bajajfinserv.in/media/catalog/product/e/d/edge50hotpink_base.jpeg" },
+      { id: "p15", brand: "OnePlus", name: "OnePlus Nord CE 5", priceCat: "15k-30k", price: 24999, priority: "battery", specs: ["8GB / 128GB", "7100mAh + 80W", "AMOLED 120Hz"], desc: "Near-premium OnePlus experience with massive 7100mAh battery.", img: "https://cdn1.jiomartjcp.com/v2/catalog-cloud/ccprod/original/products/assets/item/free/original/eopDe9wWVP-OP-Nord-CE4-Lite-Mobile-494421629-i-1-1200Wx1200H.jpeg" },
+      { id: "p16", brand: "Samsung", name: "Samsung Galaxy A35 5G", priceCat: "15k-30k", price: 27999, priority: "camera", specs: ["8GB / 128GB", "IP67 Water Safe", "50MP OIS"], desc: "Premium glass back, Nightography OIS camera and Knox security.", img: "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/g/p/d/-original-imahgy262xxdhacq.jpeg?q=70" },
+      { id: "p17", brand: "Motorola", name: "Motorola Edge 70 Fusion", priceCat: "above30k", price: 37999, priority: "battery", specs: ["8GB / 256GB", "7000mAh + 68W", "144Hz AMOLED"], desc: "All-rounder powerhouse with Snapdragon 7s Gen 4 and 144Hz screen.", img: "https://mc.bajajfinserv.in/media/catalog/product/e/d/edge50hotpink_base.jpeg" },
+      { id: "p18", brand: "OnePlus", name: "OnePlus 13R 5G", priceCat: "above30k", price: 42999, priority: "charging", specs: ["12GB / 256GB", "Snapdragon 8 Gen 3", "6000mAh + 80W"], desc: "Flagship gaming speed with 1.5K LTPO AMOLED ProXDR screen.", img: "https://image01-in.oneplus.net/media/202407/09/1a9ade03f4179103d62d796d2ec42b45.png" },
+      { id: "p19", brand: "Nothing", name: "Nothing Phone (4a) Pro", priceCat: "above30k", price: 56999, priority: "camera", specs: ["8GB / 128GB", "3.5x Telephoto", "Glyph Matrix"], desc: "Unique aluminum unibody design with triple OIS cameras.", img: "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/r/8/1/-original-imahfz2tenzpsd3p.jpeg?q=70" },
+      { id: "p20", brand: "Apple", name: "Apple iPhone 16", priceCat: "above30k", price: 74999, priority: "camera", specs: ["128GB Storage", "A18 Bionic Chip", "48MP Fusion Cam"], desc: "Super Retina XDR display, Camera Control button and USB-C charging.", img: "https://inventstore.in/wp-content/uploads/2023/09/Untitled-design-26.png" }
+    ];
+
+    const catImgs = {
+      charger: "https://www.boat-lifestyle.com/cdn/shop/products/wcd-with-type-c-cable.png?v=1613736705",
+      pd: "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MUVR3?wid=1000&hei=1000&fmt=jpeg&qlt=85",
+      powerbank: "https://www.bbassets.com/media/uploads/p/l/40325711_1-portronics-luxcell-mini-10k-225w-portable-power-bank-10000-mah-lithium-polymer-battery.jpg",
+      wireless: "https://ugreenindia.com/cdn/shop/files/ugreen-magflow-magnetic-wireless-charging-pad-25w-magsafe-compatible-9676539.webp?v=1764358719&width=800",
+      carcharger: "https://mytvs.com/cdn/shop/files/4366-2.jpg?v=1758475795",
+      wired: "https://elver.in/cdn/shop/files/1_d827fadd-f069-441b-a05d-859cbb927244.png?v=1772016280",
+      neckband: "https://www.gonoise.com/cdn/shop/files/10_result_7ec3fcf0-3098-4d54-8c3d-407d83b684b2.webp?v=1754902005&width=800",
+      tws: "https://www.boat-lifestyle.com/cdn/shop/files/Artboard1_53e44d4d-9357-48aa-ba0c-5b89f1c533d1_600x.png?v=1696594720",
+      headphone: "https://www.boat-lifestyle.com/cdn/shop/products/main2_b66dce6b-710d-49cb-9d1c-2bc8c9c0ab15_600x.png?v=1645698328",
+      speaker: "https://www.simplyshopping.in/cdn/shop/files/pico-1_2048x2048.jpg?v=1766738554",
+      glass: "https://ringke.co.in/cdn/shop/files/71-RSqgE9yL._SL1500.jpg?v=1695227631",
+      privacy: "https://ringke.co.in/cdn/shop/files/71ZckJWTIpL._SL1500.jpg?v=1695228021",
+      lens: "https://ultraglass.in/cdn/shop/files/7EEEAFB4-C1E1-4BBD-878A-CB308604256A.jpg?v=1726049235",
+      case: "https://static.wixstatic.com/media/fbebe8_b845f6ef91e24fea9df09493e1d2ceef~mv2.png/v1/fill/w_560,h_560,al_c,q_85/fbebe8_b845f6ef91e24fea9df09493e1d2ceef~mv2.png",
+      cable: "https://rukmini1.flixcart.com/image/1500/1500/xif0q/data-cable/type-c/b/f/7/original-80w-usb-c-to-c-fast-pd-nylon-braided-charging-cable-mak-original-imahke65samfnypt.jpeg?q=70",
+      multi: "https://ringke.co.in/cdn/shop/files/71r6-ySibdL._SL1500.jpg?v=1717744620",
+      otg: "https://deodap.in/cdn/shop/files/12800_micro_n_type_c_otg_adapter_2pc_showcase.png?v=1790932640",
+      stand: "https://deodap.in/cdn/shop/files/01-Hero_82bcf8b3-e417-4a97-a00d-f95a67cd0a30.jpg?v=1797746266",
+      mount: "https://grandpitstop.com/cdn/shop/files/5_13.jpg?v=1760529742&width=1000"
+    };
+
+    // 80 REAL BRANDED ACCESSORIES (4 CATEGORIES × 20 ITEMS EACH)
+    const rawAccessories = [
+      // 1. Chargers & Power Banks (20)
+      ["a1", "Samsung 25W USB-C PD Adapter", "Chargers & Power", 1199, ["25W Super Fast", "Original PD"], "Official-style 25W fast adapter for Samsung Galaxy phones.", catImgs.pd, "⚡"],
+      ["a2", "Apple 20W USB-C Power Adapter", "Chargers & Power", 1699, ["20W PD", "iPhone Fast Charge"], "Safe 0–50% fast charging in 30 mins for iPhone & iPad.", catImgs.pd, "⚡"],
+      ["a3", "OnePlus 80W SuperVOOC Charger", "Chargers & Power", 1499, ["80W Ultra Fast", "Type-C Combo"], "Original-grade rapid adapter for OnePlus & Realme phones.", catImgs.charger, "⚡"],
+      ["a4", "Xiaomi Mi 33W SonicCharge 2.0", "Chargers & Power", 899, ["33W Turbo", "Cable Included"], "BIS certified 33W charger for Redmi & POCO smartphones.", catImgs.charger, "⚡"],
+      ["a5", "Realme 45W SuperVOOC Adapter", "Chargers & Power", 1099, ["45W Fast", "Surge Safe"], "Cool and steady 45W charging for Realme P & Narzo series.", catImgs.charger, "⚡"],
+      ["a6", "Vivo 44W FlashCharge Combo", "Chargers & Power", 1099, ["44W FlashCharge", "Type-C"], "Fast FlashCharge adapter with thick copper Type-C cable.", catImgs.charger, "⚡"],
+      ["a7", "Redmi 67W SonicCharge Adapter", "Chargers & Power", 1499, ["67W HyperCharge", "6A Cable"], "High-wattage adapter for Redmi Note Pro & POCO X series.", catImgs.charger, "⚡"],
+      ["a8", "Nothing Power (45W) GaN Charger", "Chargers & Power", 1999, ["45W GaN PD", "Compact"], "Universal PD 3.0 GaN charger for phones and tablets.", catImgs.pd, "⚡"],
+      ["a9", "Spigen 35W Dual Port GaN Charger", "Chargers & Power", 1599, ["Dual USB-C", "GaN Tech"], "Charge two devices simultaneously with smart heat control.", catImgs.pd, "⚡"],
+      ["a10", "boAt 18W Dual Port Wall Charger", "Chargers & Power", 449, ["18W QC 3.0", "Dual USB"], "Budget-friendly daily fast charger with smart IC protection.", catImgs.charger, "⚡"],
+      ["a11", "Portronics Luxcell Mini 10000mAh", "Chargers & Power", 1099, ["22.5W Fast", "Pocket Size"], "Ultra-compact 10000mAh power bank with LED battery indicator.", catImgs.powerbank, "🔋"],
+      ["a12", "Xiaomi Power Bank 4i 20000mAh", "Chargers & Power", 1999, ["33W Output", "Triple Port"], "Heavy-duty 20000mAh power bank for 4 full phone charges.", catImgs.powerbank, "🔋"],
+      ["a13", "Ambrane Stylo 20000mAh Power Bank", "Chargers & Power", 1599, ["20W PD + QC", "Made in India"], "Multi-layer chipset protection with Type-C & dual USB.", catImgs.powerbank, "🔋"],
+      ["a14", "Stuffcool Mega 10000mAh MagSafe", "Chargers & Power", 2199, ["15W Wireless", "20W Wired"], "Magnetic snap-on wireless power bank for iPhone & Qi phones.", catImgs.wireless, "🔋"],
+      ["a15", "Duracell 10000mAh Slim Power Bank", "Chargers & Power", 1499, ["22.5W Fast", "Slim Body"], "Reliable everyday backup with simultaneous charging.", catImgs.powerbank, "🔋"],
+      ["a16", "URBN 20000mAh Nano Power Bank", "Chargers & Power", 1699, ["22.5W Output", "Soft Finish"], "Compact high-capacity power bank for long travel.", catImgs.powerbank, "🔋"],
+      ["a17", "Anker MagGo 15W Wireless Pad", "Chargers & Power", 1299, ["Qi2 Magnetic", "15W Fast"], "Slim magnetic wireless charging pad for desk or bedside.", catImgs.wireless, "⚡"],
+      ["a18", "Belkin BoostCharge 15W Qi Pad", "Chargers & Power", 1499, ["15W Qi Pad", "Case Friendly"], "Safe wireless charging pad with LED alignment indicator.", catImgs.wireless, "⚡"],
+      ["a19", "boAt Dual Port 38W Car Charger", "Chargers & Power", 499, ["38W PD + QC", "Metal Body"], "Fast charge two phones at once while driving.", catImgs.carcharger, "🚗"],
+      ["a20", "Portronics CarPower 30W Fast Charger", "Chargers & Power", 399, ["30W Dual Port", "Compact"], "Alloy body car charger with voltage safety protection.", catImgs.carcharger, "🚗"],
+
+      // 2. Audio & Earwear (20)
+      ["a21", "boAt Bassheads 100 Wired Earphones", "Audio & Earwear", 349, ["10mm Drivers", "HD Mic"], "Iconic hawk-inspired wired earphones with punchy bass.", catImgs.wired, "🎧"],
+      ["a22", "JBL C100SI Wired In-Ear Earphones", "Audio & Earwear", 599, ["JBL Pure Bass", "1-Button Mic"], "Lightweight wired earphones with crisp vocals and deep bass.", catImgs.wired, "🎧"],
+      ["a23", "Realme Buds 2 Wired Earphones", "Audio & Earwear", 599, ["11.2mm Bass", "Braided Wire"], "Tangle-free braided wire with built-in magnets.", catImgs.wired, "🎧"],
+      ["a24", "Samsung AKG Type-C Wired Earphones", "Audio & Earwear", 1299, ["Tuned by AKG", "Type-C DAC"], "Studio-grade Type-C wired earphones with fabric cable.", catImgs.wired, "🎧"],
+      ["a25", "Apple EarPods (USB-C)", "Audio & Earwear", 1799, ["USB-C Plug", "Clear Mic"], "Comfortable ergonomic design with crisp call quality.", catImgs.wired, "🎧"],
+      ["a26", "OnePlus Bullets Wireless Z2", "Audio & Earwear", 1599, ["30Hr Battery", "10m Fast Charge"], "12.4mm bass driver neckband with IP55 sweat resistance.", catImgs.neckband, "🎧"],
+      ["a27", "boAt Rockerz 255 Pro+ Neckband", "Audio & Earwear", 1199, ["60Hr Playback", "IPX7 Water Safe"], "ASAP Charge neckband with magnetic power earbuds.", catImgs.neckband, "🎧"],
+      ["a28", "Realme Buds Wireless 3 ANC", "Audio & Earwear", 1699, ["30dB ANC", "40Hr Backup"], "Active noise cancellation neckband with 360° spatial audio.", catImgs.neckband, "🎧"],
+      ["a29", "Noise Buds VS104 TWS Earbuds", "Audio & Earwear", 1099, ["45Hr Playtime", "Quad Mic ENC"], "Stylish true wireless earbuds with HyperSync pairing.", catImgs.tws, "🎧"],
+      ["a30", "boAt Airdopes 141 TWS Earbuds", "Audio & Earwear", 1199, ["42Hr Backup", "BEAST Gaming"], "Low-latency TWS earbuds with ENx clear calling tech.", catImgs.tws, "🎧"],
+      ["a31", "OnePlus Nord Buds 2r TWS", "Audio & Earwear", 1799, ["12.4mm Driver", "38Hr Battery"], "Deep bass TWS with dual-mic AI clear calls and IP55.", catImgs.tws, "🎧"],
+      ["a32", "Realme Buds T300 TWS ANC", "Audio & Earwear", 2199, ["30dB ANC", "40Hr Playtime"], "Dolby Atmos support and 50ms ultra-low gaming latency.", catImgs.tws, "🎧"],
+      ["a33", "Boult Audio Z40 Pro TWS", "Audio & Earwear", 1299, ["100Hr Total", "Quad Mic ENC"], "Long-lasting rubberized grip case with 45ms gaming mode.", catImgs.tws, "🎧"],
+      ["a34", "JBL Wave Beam TWS Earbuds", "Audio & Earwear", 2799, ["JBL Deep Bass", "IP54 Dust/Water"], "Ergonomic stick-closed TWS with Smart Ambient mode.", catImgs.tws, "🎧"],
+      ["a35", "boAt Rockerz 450 Wireless Headphones", "Audio & Earwear", 1399, ["15Hr Backup", "40mm Drivers"], "Padded soft earcups with Bluetooth + AUX dual mode.", catImgs.headphone, "🎧"],
+      ["a36", "Sony WH-CH520 On-Ear Headphones", "Audio & Earwear", 3999, ["50Hr Battery", "Multipoint BT"], "Lightweight Sony headphones with DSEE sound upscaling.", catImgs.headphone, "🎧"],
+      ["a37", "JBL Go 3 Portable Mini Speaker", "Audio & Earwear", 2499, ["IP67 Waterproof", "JBL Pro Sound"], "Ultra-portable pocket speaker with bold outdoor sound.", catImgs.speaker, "🔊"],
+      ["a38", "boAt Stone 352 Bluetooth Speaker", "Audio & Earwear", 1499, ["10W RMS Sound", "IPX7 • 12Hr"], "Rugged cylindrical speaker with TWS stereo pairing.", catImgs.speaker, "🔊"],
+      ["a39", "Portronics SoundDrum 1 Speaker", "Audio & Earwear", 899, ["10W Bass", "Type-C + FM"], "Compact loud speaker with built-in mic and USB slot.", catImgs.speaker, "🔊"],
+      ["a40", "Zebronics Zeb-County Mini Speaker", "Audio & Earwear", 549, ["Built-in FM", "SD + AUX + BT"], "Carry-handle portable speaker for home & outdoor use.", catImgs.speaker, "🔊"],
+
+      // 3. Covers & Screen Guards (20)
+      ["a41", "Spigen Rugged Armor Back Case", "Covers & Guards", 899, ["Air Cushion", "Carbon Texture"], "Military-grade drop protection with slim matte grip.", catImgs.case, "🛡️"],
+      ["a42", "Ringke Fusion Clear Back Case", "Covers & Guards", 799, ["PC Hard Back", "Anti-Yellow"], "Crystal-clear hybrid case showing original phone color.", catImgs.case, "🛡️"],
+      ["a43", "DailyObjects MagSafe Matte Case", "Covers & Guards", 699, ["Magnetic Ring", "Raised Edges"], "Executive frosted back cover with strong MagSafe hold.", catImgs.case, "🛡️"],
+      ["a44", "Kapaver Impulse Shockproof Case", "Covers & Guards", 599, ["Raised Lip", "Matte Armor"], "Heavy-duty Indian brand case with tactile buttons.", catImgs.case, "🛡️"],
+      ["a45", "ESR Classic Hybrid MagSafe Case", "Covers & Guards", 999, ["3x Drop Tested", "Clear Acrylic"], "Scratch-resistant clear back with camera guard ring.", catImgs.case, "🛡️"],
+      ["a46", "Liquid Silicone Soft-Touch Case", "Covers & Guards", 249, ["Microfiber Inside", "All Models"], "Anti-slip soft matte silicone cover in 8 colors.", catImgs.case, "🛡️"],
+      ["a47", "Executive Leather Flip Wallet Cover", "Covers & Guards", 349, ["Card Slots", "Magnetic Clasp"], "Full 360° front & back protection with kickstand mode.", catImgs.case, "🛡️"],
+      ["a48", "Armor Ring-Stand Shockproof Cover", "Covers & Guards", 299, ["360° Ring Stand", "Car Mount Ready"], "Dual-layer rugged case with built-in metal kickstand.", catImgs.case, "🛡️"],
+      ["a49", "Transparent Airbag Corner TPU Case", "Covers & Guards", 149, ["4-Corner Airbag", "Slim Fit"], "Everyday crystal clear shock-absorbing back cover.", catImgs.case, "🛡️"],
+      ["a50", "360° Magnetic Metal Frame Case", "Covers & Guards", 499, ["Tempered Back", "Metal Bumper"], "Snap-on magnetic aluminum frame with clear back glass.", catImgs.case, "🛡️"],
+      ["a51", "Spigen AlignMaster Tempered Glass", "Covers & Guards", 699, ["9H Hardness", "Auto-Align Tray"], "Bubble-free precision tempered glass with oleophobic coat.", catImgs.glass, "🛡️"],
+      ["a52", "Ringke Dual Easy Screen Film", "Covers & Guards", 449, ["Self-Healing", "Case Friendly"], "Ultra-clear flexible film ideal for fingerprint sensors.", catImgs.glass, "🛡️"],
+      ["a53", "11D Full-Glue Edge Tempered Glass", "Covers & Guards", 99, ["Edge-to-Edge", "Free Fitting"], "HD clear 9H full-screen glass with shop installation.", catImgs.glass, "🛡️"],
+      ["a54", "Matte Anti-Glare Gaming Glass", "Covers & Guards", 149, ["Smooth Glide", "Anti-Fingerprint"], "Zero-reflection matte glass for BGMI & outdoor use.", catImgs.glass, "🛡️"],
+      ["a55", "9H Privacy Anti-Spy Tempered Glass", "Covers & Guards", 199, ["Side-View Block", "HD Front View"], "Keeps chats and banking PINs private in public places.", catImgs.privacy, "🛡️"],
+      ["a56", "UV Liquid Curved Screen Protector", "Covers & Guards", 299, ["Curved Displays", "Full Glue"], "Zero-gap UV glass for Moto Edge, Vivo & Samsung curved screens.", catImgs.glass, "🛡️"],
+      ["a57", "Hydrogel Self-Healing Membrane", "Covers & Guards", 199, ["Unbreakable", "Custom Cut"], "Flexible nano-hydrogel guard for flat & foldable screens.", catImgs.glass, "🛡️"],
+      ["a58", "UltraGlass Camera Lens Ring Set", "Covers & Guards", 149, ["9H Sapphire", "Flash Safe"], "Individual metal-ring glass protectors for rear cameras.", catImgs.lens, "🛡️"],
+      ["a59", "3M Carbon-Fiber Back Skin Wrap", "Covers & Guards", 120, ["Anti-Scratch", "Bubble Free"], "Textured back laminate protecting glass backs from dust marks.", catImgs.case, "🛡️"],
+      ["a60", "IPX8 Waterproof Mobile Pouch", "Covers & Guards", 199, ["Touch Friendly", "Neck Lanyard"], "Rain & pool-safe transparent pouch for monsoon & travel.", catImgs.case, "🛡️"],
+
+      // 4. Cables, Stands & Gadgets (20)
+      ["a61", "boAt Deuce 300 Braided Type-C Cable", "Cables & Gadgets", 199, ["1.5m Braided", "3A Fast Sync"], "10000+ bend lifespan nylon braided Type-C cable.", catImgs.cable, "🔌"],
+      ["a62", "Portronics Konnect L 60W Type-C", "Cables & Gadgets", 179, ["60W PD Fast", "1.2m Strong"], "Tangle-free fast charging and 480Mbps data cable.", catImgs.cable, "🔌"],
+      ["a63", "Apple USB-C to Lightning Cable (1m)", "Cables & Gadgets", 1499, ["MFi Certified", "PD Fast Charge"], "Genuine fast charging & data sync cable for iPhone.", catImgs.cable, "🔌"],
+      ["a64", "OnePlus Red 100W SuperVOOC Cable", "Cables & Gadgets", 499, ["10A High Current", "Iconic Red"], "Thick silicone red cable supporting 65W/80W/100W.", catImgs.cable, "🔌"],
+      ["a65", "Xiaomi Mi 6A Turbo Type-C Cable", "Cables & Gadgets", 349, ["6A HyperCharge", "1m Length"], "Supports 33W, 67W & 120W Xiaomi/Redmi/POCO charging.", catImgs.cable, "🔌"],
+      ["a66", "Ambrane 3-in-1 Braided Multi Cable", "Cables & Gadgets", 249, ["Type-C+Micro+iOS", "1.25m"], "One cable for all family phones while travelling.", catImgs.multi, "🔌"],
+      ["a67", "Duracell 60W USB-C to C Cable", "Cables & Gadgets", 349, ["60W PD", "2 Year Warranty"], "Heavy-duty Type-C to Type-C cable for phones & laptops.", catImgs.cable, "🔌"],
+      ["a68", "SanDisk Ultra 64GB MicroSD Card", "Cables & Gadgets", 549, ["140MB/s Read", "Class 10 A1"], "Expand phone storage for photos, 4K videos and apps.", catImgs.otg, "💾"],
+      ["a69", "SanDisk Ultra Dual Drive 64GB OTG", "Cables & Gadgets", 699, ["Type-C + USB-A", "150MB/s"], "Transfer photos directly from phone to laptop easily.", catImgs.otg, "💾"],
+      ["a70", "Portronics Type-C to USB OTG Adapter", "Cables & Gadgets", 99, ["Plug & Play", "Aluminum"], "Connect pen drives, mouse or keyboard to your phone.", catImgs.otg, "🔌"],
+      ["a71", "Apple USB-C to 3.5mm Audio Adapter", "Cables & Gadgets", 899, ["Built-in DAC", "Hi-Res Audio"], "Crystal-clear 3.5mm headphone converter for USB-C phones.", catImgs.otg, "🔌"],
+      ["a72", "OnePlus Type-C to 3.5mm Dongle", "Cables & Gadgets", 349, ["Mic Supported", "Compact"], "Use wired 3.5mm earphones smoothly on Type-C phones.", catImgs.otg, "🔌"],
+      ["a73", "Portronics Modesk Universal Stand", "Cables & Gadgets", 199, ["Metal Body", "Anti-Skid"], "Sturdy desk holder for online classes and video calls.", catImgs.stand, "📱"],
+      ["a74", "Tukzer Foldable Aluminum Desk Stand", "Cables & Gadgets", 349, ["Height Adjust", "Pocket Fold"], "Premium rotatable aluminum stand for phones & tablets.", catImgs.stand, "📱"],
+      ["a75", "GrandPitstop Bike Mobile Holder", "Cables & Gadgets", 499, ["Vibration Free", "Metal Clamp"], "Secure handlebar mount for safe Google Maps riding.", catImgs.mount, "🏍️"],
+      ["a76", "Portronics Clamp M Car Dashboard Holder", "Cables & Gadgets", 399, ["360° Rotate", "Suction Lock"], "One-touch lock windshield & dashboard car mount.", catImgs.mount, "🚗"],
+      ["a77", "Digitek 10-Inch LED Ring Light + Stand", "Cables & Gadgets", 899, ["3 Color Modes", "Phone Clip"], "Bright studio lighting for Reels, YouTube & Zoom calls.", catImgs.stand, "💡"],
+      ["a78", "Bluetooth Selfie Stick Tripod + Remote", "Cables & Gadgets", 399, ["3-in-1 Tripod", "Wireless Shutter"], "Extendable stainless-steel selfie stick for group photos.", catImgs.stand, "📸"],
+      ["a79", "Semiconductor RGB Mobile Cooling Fan", "Cables & Gadgets", 799, ["Instant Ice Cool", "Type-C Powered"], "Clip-on gaming cooler prevents frame drops in BGMI.", catImgs.stand, "❄️"],
+      ["a80", "7-in-1 Screen & Earbuds Cleaning Kit", "Cables & Gadgets", 199, ["Spray + Brush", "Earbud Pen"], "Complete kit to clean screens, speakers, ports & earbuds.", catImgs.stand, "✨"]
+    ];
+
+    const accessories = rawAccessories.map(([id, name, category, price, specs, desc, img, icon]) => ({
+      id, name, category, price, specs, desc, img, icon
+    }));
+
+    const repairServices = {
+      checkup: { title: "Free Phone Checkup & Diagnosis", desc: "Complete hardware, charging & battery fault check bina kisi charge ke.", price: "₹0 (Free)", time: "10 – 15 Mins" },
+      glass: { title: "Front Touch Glass Only", desc: "Display theek chal raha hai aur sirf glass toota hai — pura display mat badlein.", price: "₹450 – ₹900", time: "1 Hour" },
+      screen: { title: "Full Display / Folder Replacement", desc: "Broken, black ya touch-dead LCD / AMOLED screen replacement.", price: "₹900 – ₹3,500", time: "1 – 2 Hours" },
+      battery: { title: "Mobile Battery Replacement", desc: "Weak, swollen ya jaldi discharge hone wali battery ki jagah nayi battery.", price: "₹500 – ₹1,400", time: "30 – 45 Mins" },
+      charging: { title: "Charging Port / Type-C Jack", desc: "Loose charging pin, slow charging ya charging strip/IC repair.", price: "₹250 – ₹600", time: "30 – 45 Mins" },
+      speaker: { title: "Ear Speaker, Ringer & Mic", desc: "Call par kam aawaz aana, buzzing speaker ya mic problem fix.", price: "₹200 – ₹500", time: "30 – 45 Mins" },
+      backglass: { title: "Back Panel / Back Glass", desc: "Toote hue back glass ya damaged body cover ka neat replacement.", price: "₹300 – ₹900", time: "45 Mins" },
+      camera: { title: "Camera Glass & Camera Module", desc: "Scratched camera lens glass ya blurry rear/front camera replacement.", price: "₹200 – ₹1,500", time: "45 Mins" },
+      buttons: { title: "Power / Volume Button & SIM Tray", desc: "Jam ya kharab side button strip aur broken SIM tray replacement.", price: "₹150 – ₹450", time: "30 Mins" },
+      software: { title: "Software Fix & Water Damage", desc: "Hanging phone, OS flashing, unlock aur paani mein gire phone ki cleaning.", price: "₹250 – ₹1,500", time: "1 – 3 Hours" }
+    };
+
+    let currentPhoneFilter = "All";
+    let currentAccFilter = "All";
+    let cart = JSON.parse(localStorage.getItem("ra_cart") || "[]");
+    let wishlist = JSON.parse(localStorage.getItem("ra_wishlist") || "[]");
+    let compareList = [];
+
+    function formatINR(num) { return "₹" + num.toLocaleString("en-IN"); }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 2400);
+    }
+
+    function setTheme(themeName, btnEl) {
+      document.documentElement.style.removeProperty("--primary");
+      document.documentElement.style.removeProperty("--secondary");
+      document.documentElement.style.removeProperty("--accent");
+      document.body.setAttribute("data-theme", themeName);
+      localStorage.setItem("ra_theme", themeName);
+      document.querySelectorAll(".theme-dot").forEach((d) => d.classList.remove("active"));
+      if (btnEl) btnEl.classList.add("active");
+      showToast(`🎨 Theme: ${themeName.charAt(0).toUpperCase() + themeName.slice(1)}`);
+    }
+
+    function applyCustomColors() {
+      const p = document.getElementById("custom-primary").value;
+      const s = document.getElementById("custom-secondary").value;
+      document.documentElement.style.setProperty("--primary", p);
+      document.documentElement.style.setProperty("--accent", p);
+      document.documentElement.style.setProperty("--secondary", s);
+      document.querySelectorAll(".theme-dot").forEach((d) => d.classList.remove("active"));
+    }
+
+    function initTheme() {
+      const saved = localStorage.getItem("ra_theme") || "peacock";
+      document.body.setAttribute("data-theme", saved);
+      document.querySelectorAll(".theme-dot").forEach((d) => d.classList.toggle("active", d.dataset.setTheme === saved));
+    }
+
+    function updateLiveShopStatus() {
+      const hour = new Date().getHours();
+      const isOpen = hour >= 9 && hour < 19;
+      document.getElementById("live-dot").classList.toggle("closed", !isOpen);
+      document.getElementById("live-status-text").textContent = isOpen ? "Open Now • Visit or Call Us" : "Closed Now • Opens at 9:00 AM";
+    }
+
+    window.addEventListener("scroll", () => {
+      const s = window.scrollY;
+      const m = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("scroll-progress").style.width = (m > 0 ? (s / m) * 100 : 0) + "%";
+      document.getElementById("top-btn").style.display = s > 450 ? "inline-flex" : "none";
+    });
+
+    function toggleWishlist(id, e) {
+      e.stopPropagation();
+      wishlist = wishlist.includes(id) ? wishlist.filter((x) => x !== id) : [...wishlist, id];
+      localStorage.setItem("ra_wishlist", JSON.stringify(wishlist));
+      updateWishCounts();
+      renderPhones();
+      renderAccessories();
+      showToast(wishlist.includes(id) ? "Saved to Wishlist ❤️" : "Removed from Saved");
+    }
+
+    function updateWishCounts() {
+      document.getElementById("phone-wish-count").textContent = wishlist.filter((id) => id.startsWith("p")).length;
+      document.getElementById("acc-wish-count").textContent = wishlist.filter((id) => id.startsWith("a")).length;
+    }
+
+    function toggleCompare(id) {
+      if (compareList.includes(id)) compareList = compareList.filter((x) => x !== id);
+      else if (compareList.length >= 3) { showToast("Max 3 phones compare kar sakte hain!"); return; }
+      else compareList.push(id);
+      const dock = document.getElementById("compare-dock");
+      dock.classList.toggle("show", compareList.length > 0);
+      document.getElementById("compare-dock-text").textContent = `⚖️ ${compareList.length} Phone${compareList.length > 1 ? "s" : ""}`;
+      renderPhones();
+    }
+
+    function clearCompare() { compareList = []; document.getElementById("compare-dock").classList.remove("show"); renderPhones(); }
+
+    function openCompareModal() {
+      if (compareList.length < 2) { showToast("Kam se kam 2 phones select karein!"); return; }
+      const items = compareList.map((id) => phones.find((p) => p.id === id)).filter(Boolean);
+      document.getElementById("compare-content").innerHTML = `
+        <table class="compare-table">
+          <tr><th>Feature</th>${items.map((p) => `<th>${p.name}</th>`).join("")}</tr>
+          <tr><td><strong>Price</strong></td>${items.map((p) => `<td style="font-weight:800; color:var(--secondary);">${formatINR(p.price)}</td>`).join("")}</tr>
+          <tr><td><strong>Brand</strong></td>${items.map((p) => `<td>${p.brand}</td>`).join("")}</tr>
+          <tr><td><strong>Specs</strong></td>${items.map((p) => `<td>${p.specs.join("<br>")}</td>`).join("")}</tr>
+          <tr><td><strong>Action</strong></td>${items.map((p) => `<td><button class="btn btn-primary btn-small" onclick="addToCartById('${p.id}','phone')">+ Cart</button></td>`).join("")}</tr>
+        </table>`;
+      document.getElementById("compare-modal").classList.add("open");
+    }
+    function closeCompareModal() { document.getElementById("compare-modal").classList.remove("open"); }
+
+    function setShopFallback(img) { img.onerror = null; img.src = makeOfflineFallback("Ramesh Arya Mobile Shop", "🏪"); }
+    function setOwnerFallback(img) { img.onerror = null; img.src = makeOfflineFallback("Ramesh Arya (Owner)", "👤"); }
+
+    function switchShopView(view, btn) {
+      document.querySelectorAll(".thumb-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      const img = document.getElementById("shop-main-img");
+      img.onerror = function() { setShopFallback(this); };
+      img.src = view === "front" ? "images/shop.jpg" : "images/shop-inside.jpg";
+      document.getElementById("shop-file-hint").innerHTML = view === "front" ? 'Path: <code>images/shop.jpg</code>' : 'Path: <code>images/shop-inside.jpg</code>';
+    }
+
+    function previewUploadedPhoto(e, target) {
+      const f = e.target.files[0];
+      if (!f) return;
+      const r = new FileReader();
+      r.onload = (ev) => {
+        document.getElementById(target === "shop" ? "shop-main-img" : "owner-img").src = ev.target.result;
+        showToast("Photo updated!");
+      };
+      r.readAsDataURL(f);
+    }
+
+    function filterPhones(cat, btn) {
+      currentPhoneFilter = cat;
+      document.querySelectorAll("#phone-filters .filter-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderPhones();
+    }
+
+    function renderPhones() {
+      const q = document.getElementById("phone-search").value.toLowerCase().trim();
+      const s = document.getElementById("phone-sort").value;
+      let list = phones.filter((p) => {
+        const mc = currentPhoneFilter === "All" || (currentPhoneFilter === "wishlist" ? wishlist.includes(p.id) : p.priceCat === currentPhoneFilter);
+        const mq = p.name.toLowerCase().includes(q) || p.brand.toLowerCase().includes(q) || p.specs.join(" ").toLowerCase().includes(q);
+        return mc && mq;
+      });
+      if (s === "low") list.sort((a, b) => a.price - b.price);
+      if (s === "high") list.sort((a, b) => b.price - a.price);
+
+      const grid = document.getElementById("phones-grid");
+      if (!list.length) { grid.innerHTML = `<div class="empty-msg">Koi phone nahi mila.</div>`; return; }
+
+      grid.innerHTML = list.map((p) => {
+        const wa = encodeURIComponent(`Hello Ramesh Arya Mobile Repair Shop, mujhe "${p.name}" (${formatINR(p.price)}) chahiye.`);
+        const saved = wishlist.includes(p.id), comp = compareList.includes(p.id);
+        return `
+          <div class="card">
+            <div class="product-media" onclick="openItemLightbox('${p.id}','phone',this)">
+              <span class="badge-overlay">${priceCategoryLabels[p.priceCat]}</span>
+              <button class="wish-btn ${saved ? "saved" : ""}" onclick="toggleWishlist('${p.id}',event)">${saved ? "❤️" : "🤍"}</button>
+              <img src="${p.img}" alt="${p.name}" loading="lazy" referrerpolicy="no-referrer" onerror="handleImgFallback(this,'','${p.name}','📱')" />
+            </div>
+            <div class="card-body">
+              <h3>${p.name}</h3>
+              <p class="card-desc">${p.desc}</p>
+              <div class="spec-pills">${p.specs.map((x) => `<span class="spec-pill">${x}</span>`).join("")}</div>
+              <div class="price-row">
+                <span class="price">${formatINR(p.price)}</span>
+                <div class="card-actions">
+                  <button class="compare-toggle-btn ${comp ? "selected" : ""}" onclick="toggleCompare('${p.id}')">${comp ? "✓" : "⚖️"}</button>
+                  <button class="btn btn-primary btn-small" onclick="addToCartById('${p.id}','phone')">+ Cart</button>
+                  <a href="https://wa.me/${SHOP_PHONE}?text=${wa}" target="_blank" rel="noopener" class="btn btn-whatsapp btn-small">💬</a>
+                </div>
+              </div>
+            </div>
+          </div>`;
+      }).join("");
+    }
+
+    function suggestPhone() {
+      const b = document.getElementById("helper-budget").value;
+      const pr = document.getElementById("helper-priority").value;
+      const m = phones.find((p) => p.priceCat === b && p.priority === pr) || phones.find((p) => p.priceCat === b);
+      if (!m) return;
+      const box = document.getElementById("helper-result");
+      box.innerHTML = `<div><strong>🏆 Best Match: ${m.name} — ${formatINR(m.price)}</strong><div style="font-size:0.84rem; color:var(--text-muted);">${m.specs.join(" • ")}</div></div><button class="btn btn-primary btn-small" onclick="addToCartById('${m.id}','phone')">+ Cart</button>`;
+      box.classList.add("show");
+    }
+
+    function filterAccessories(cat, btn) {
+      currentAccFilter = cat;
+      document.querySelectorAll("#accessory-filters .filter-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderAccessories();
+    }
+
+    function renderAccessories() {
+      const q = document.getElementById("acc-search").value.toLowerCase().trim();
+      const s = document.getElementById("acc-sort").value;
+      let list = accessories.filter((a) => {
+        const mc = currentAccFilter === "All" || (currentAccFilter === "wishlist" ? wishlist.includes(a.id) : a.category === currentAccFilter);
+        const mq = a.name.toLowerCase().includes(q) || a.desc.toLowerCase().includes(q) || a.category.toLowerCase().includes(q) || a.specs.join(" ").toLowerCase().includes(q);
+        return mc && mq;
+      });
+      if (s === "low") list.sort((a, b) => a.price - b.price);
+      if (s === "high") list.sort((a, b) => b.price - a.price);
+
+      const grid = document.getElementById("accessories-grid");
+      if (!list.length) { grid.innerHTML = `<div class="empty-msg">Koi accessory nahi mili.</div>`; return; }
+
+      grid.innerHTML = list.map((a) => {
+        const wa = encodeURIComponent(`Hello Ramesh Arya Mobile Repair Shop, mujhe "${a.name}" (${formatINR(a.price)}) chahiye.`);
+        const saved = wishlist.includes(a.id);
+        return `
+          <div class="card">
+            <div class="product-media" onclick="openItemLightbox('${a.id}','acc',this)">
+              <span class="badge-overlay">${a.category}</span>
+              <button class="wish-btn ${saved ? "saved" : ""}" onclick="toggleWishlist('${a.id}',event)">${saved ? "❤️" : "🤍"}</button>
+              <img src="${a.img}" alt="${a.name}" loading="lazy" referrerpolicy="no-referrer" onerror="handleImgFallback(this,'','${a.name}','${a.icon}')" />
+            </div>
+            <div class="card-body">
+              <h3>${a.name}</h3>
+              <p class="card-desc">${a.desc}</p>
+              <div class="spec-pills">${a.specs.map((x) => `<span class="spec-pill">${x}</span>`).join("")}</div>
+              <div class="price-row">
+                <span class="price">${formatINR(a.price)}</span>
+                <div class="card-actions">
+                  <button class="btn btn-primary btn-small" onclick="addToCartById('${a.id}','acc')">+ Cart</button>
+                  <a href="https://wa.me/${SHOP_PHONE}?text=${wa}" target="_blank" rel="noopener" class="btn btn-whatsapp btn-small">💬 Ask</a>
+                </div>
+              </div>
+            </div>
+          </div>`;
+      }).join("");
+    }
+
+    function renderRepairCards() {
+      document.getElementById("repair-price-grid").innerHTML = Object.entries(repairServices).map(([k, srv]) => `
+        <div class="repair-price-card">
+          <div><h4>🔧 ${srv.title}</h4><p style="font-size:0.84rem; color:var(--text-muted); margin-top:4px;">${srv.desc}</p></div>
+          <div>
+            <div class="repair-meta"><span class="repair-cost">${srv.price}</span><span class="repair-time">⏱ ${srv.time}</span></div>
+            <button class="btn btn-outline btn-small" style="width:100%; margin-top:10px;" onclick="selectRepairOption('${k}')">Select &amp; Book</button>
+          </div>
+        </div>`).join("");
+    }
+
+    function selectRepairOption(k) {
+      document.getElementById("repair-issue").value = k;
+      updateRepairEstimate();
+      document.getElementById("repair-booking-box").scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    function updateRepairEstimate() {
+      const srv = repairServices[document.getElementById("repair-issue").value];
+      document.getElementById("est-price").textContent = srv.price;
+      document.getElementById("est-time").textContent = "⏱ Time: " + srv.time;
+    }
+
+    function bookRepairWhatsApp() {
+      const n = document.getElementById("cust-name").value.trim() || "Customer";
+      const m = document.getElementById("device-model").value.trim() || "Not specified";
+      const srv = repairServices[document.getElementById("repair-issue").value];
+      const msg = encodeURIComponent(`Hello Ramesh Arya Mobile Repair Shop,\nRepair Booking:\n• Name: ${n}\n• Model: ${m}\n• Issue: ${srv.title}\n• Estimate: ${srv.price}`);
+      window.open(`https://wa.me/${SHOP_PHONE}?text=${msg}`, "_blank");
+    }
+
+    function toggleCart(open) { document.getElementById("cart-overlay").classList.toggle("open", open); }
+
+    function addToCartById(id, type) {
+      const item = type === "phone" ? phones.find((x) => x.id === id) : accessories.find((x) => x.id === id);
+      if (!item) return;
+      const ex = cart.find((i) => i.id === item.id);
+      if (ex) ex.qty += 1; else cart.push({ id: item.id, name: item.name, price: item.price, qty: 1 });
+      localStorage.setItem("ra_cart", JSON.stringify(cart));
+      renderCart();
+      showToast(`Added "${item.name}" 🛒`);
+    }
+
+    function updateQty(idx, d) {
+      cart[idx].qty += d;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      localStorage.setItem("ra_cart", JSON.stringify(cart));
+      renderCart();
+    }
+
+    function renderCart() {
+      document.getElementById("cart-count").textContent = cart.reduce((s, i) => s + i.qty, 0);
+      document.getElementById("cart-total").textContent = formatINR(cart.reduce((s, i) => s + i.price * i.qty, 0));
+      const c = document.getElementById("cart-items");
+      if (!cart.length) { c.innerHTML = `<p style="color:var(--text-muted); text-align:center; padding:28px 0;">Cart khaali hai.</p>`; return; }
+      c.innerHTML = cart.map((i, idx) => `
+        <div class="cart-item">
+          <div><strong style="font-size:0.9rem;">${i.name}</strong><div style="font-size:0.82rem; color:var(--secondary); font-weight:700;">${formatINR(i.price)} × ${i.qty}</div></div>
+          <div class="qty-controls"><button class="qty-btn" onclick="updateQty(${idx},-1)">−</button><span>${i.qty}</span><button class="qty-btn" onclick="updateQty(${idx},1)">+</button></div>
+        </div>`).join("");
+    }
+
+    function checkoutWhatsApp() {
+      if (!cart.length) { showToast("Pehle cart mein item add karein!"); return; }
+      const lines = cart.map((i, idx) => `${idx + 1}. ${i.name} (Qty: ${i.qty}) - ${formatINR(i.price * i.qty)}`).join("\n");
+      const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      window.open(`https://wa.me/${SHOP_PHONE}?text=${encodeURIComponent(`Hello Ramesh Arya Mobile Repair Shop,\nOrder:\n${lines}\n\nTotal: ${formatINR(total)}`)}`, "_blank");
+    }
+
+    function openMediaLightbox(type) {
+      const img = document.getElementById(type === "shop" ? "shop-main-img" : "owner-img");
+      document.getElementById("lightbox-img").src = img.src;
+      document.getElementById("lightbox-title").textContent = type === "shop" ? "Ramesh Arya Mobile Repair Shop" : "Ramesh Arya (Owner)";
+      document.getElementById("lightbox-desc").textContent = "Khaniyara Road, Kand (Uparli Dar), Dharamshala";
+      document.getElementById("lightbox-price").textContent = "";
+      document.getElementById("lightbox-wrap").classList.remove("zoomed");
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function openItemLightbox(id, type, mediaEl) {
+      const item = type === "phone" ? phones.find((p) => p.id === id) : accessories.find((a) => a.id === id);
+      if (!item) return;
+      const imgEl = mediaEl.querySelector("img");
+      document.getElementById("lightbox-img").src = imgEl ? imgEl.src : item.img;
+      document.getElementById("lightbox-title").textContent = item.name;
+      document.getElementById("lightbox-desc").textContent = `${item.specs.join(" • ")} — ${item.desc}`;
+      document.getElementById("lightbox-price").textContent = formatINR(item.price);
+      document.getElementById("lightbox-wrap").classList.remove("zoomed");
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function toggleLightboxZoom() { document.getElementById("lightbox-wrap").classList.toggle("zoomed"); }
+    function closeLightbox() { document.getElementById("lightbox").classList.remove("open"); }
+
+    initTheme();
+    updateLiveShopStatus();
+    updateWishCounts();
+    renderPhones();
+    renderAccessories();
+    renderRepairCards();
+    updateRepairEstimate();
+    renderCart();
+  </script>
+</body>
+</html>
